@@ -1,0 +1,11 @@
+langchain-core
+langchain-openai
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pydantic
+python-dotenv
+pandas
+tiktoken
