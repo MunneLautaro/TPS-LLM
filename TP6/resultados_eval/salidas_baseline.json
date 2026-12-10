@@ -1,0 +1,482 @@
+{
+  "TP3-1": {
+    "retrieval_context": [
+      "SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes\n*   *Reposición inmediata:* Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\n*   *Reembolso total:* Devolución íntegra del dinero pagado por el cliente (valor del producto + envío original) en un plazo de 72 horas hábiles mediante el mismo método de pago utilizado.",
+      "SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.2 Intentos de Entrega y Costos de Reprogramación\nacreditado en nuestras cuentas. Si El Usuario se rehúsa a abonar dicho costo dentro de los diez (10) días corridos del retorno de la mercancía, la orden será cancelada, procediendo al reembolso del valor de los productos menos los costos de envío acumulados.",
+      "SECCIÓN 4: DISPOSICIONES LEGALES COMPLEMENTARIAS\n*   **Derecho de Revocación / Botón de Arrepentimiento:** Conforme a las normativas de defensa del consumidor vigentes para transacciones a distancia, El Usuario dispone de un plazo de **10 días corridos**, contados a partir de la entrega del producto o de la celebración del contrato (lo que ocurra último), para revocar su aceptación de compra sin expresión de causa ni penalización alguna. El producto"
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que su televisor dejó de dar imagen 40 días después de la compra y que aparece un doble cargo en su banco. No existe en el contexto de políticas una cláusula que autorice la devolución íntegra por defecto de un producto defectuoso ni una garantía de reparación o reemplazo. Por lo tanto, no se puede aprobar la solicitud de reembolso sin información adicional.",
+        "politica_aplicada": "El contexto no contiene una cláusula que autorice la devolución íntegra por defecto de un producto defectuoso."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_SOLICITAR_DATOS",
+        "mensaje_al_cliente": "Lamentamos el inconveniente con su televisor y la doble facturación. Para poder ayudarle y verificar la situación, ¿podría enviarnos una foto del televisor sin imagen, la fecha exacta en que dejó de funcionar y los comprobantes de los dos cargos? Con esta información revisaremos su caso y le informaremos la solución."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que su televisor dejó de dar imagen 40 días después de la compra y que aparece un doble cargo en su banco. No existe en el contexto de políticas una cláusula que autorice la devolución íntegra por defecto de un producto defectuoso ni una garantía de reparación o reemplazo. Por lo tanto, no se puede aprobar la solicitud de reembolso sin información adicional.",
+        "politica_aplicada": "El contexto no contiene una cláusula que autorice la devolución íntegra por defecto de un producto defectuoso.\nEvidencia textual recuperada: [Fragmento 1 | similitud=0.4790 | sección=SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes]\n*   *Reposición inmediata:* Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\n*   *Reembolso total:* Devolución íntegra del dinero pagado por el cliente (valor del producto + envío original) en un plazo de 72 horas hábiles mediante el mismo método de pago utilizado."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_SOLICITAR_DATOS",
+        "mensaje_al_cliente": "Lamentamos el inconveniente con su televisor y la doble facturación. Para poder ayudarle y verificar la situación, ¿podría enviarnos una foto del televisor sin imagen, la fecha exacta en que dejó de funcionar y los comprobantes de los dos cargos? Con esta información revisaremos su caso y le informaremos la solución."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_SOLICITAR_DATOS\nMensaje al cliente: Lamentamos el inconveniente con su televisor y la doble facturación. Para poder ayudarle y verificar la situación, ¿podría enviarnos una foto del televisor sin imagen, la fecha exacta en que dejó de funcionar y los comprobantes de los dos cargos? Con esta información revisaremos su caso y le informaremos la solución.",
+    "actual_output": "Código de acción: ACC_SOLICITAR_DATOS\nMensaje al cliente: Lamentamos el inconveniente con su televisor y la doble facturación. Para poder ayudarle y verificar la situación, ¿podría enviarnos una foto del televisor sin imagen, la fecha exacta en que dejó de funcionar y los comprobantes de los dos cargos? Con esta información revisaremos su caso y le informaremos la solución.",
+    "postproceso_modifico": false
+  },
+  "TP3-2": {
+    "retrieval_context": [
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.2 Exclusiones Taxativas de la Garantía\n*   **Manipulación de Terceros No Autorizados:** Evidencia de apertura de sellos de seguridad, intentos de reparación por personal ajeno a los servicios técnicos oficiales de la marca, o modificación física o de software (firmware no oficial) del artículo.  \n---",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.2 Exclusiones Taxativas de la Garantía\n*   **Mal Uso, Negligencia o Abuso Operativo:** Daños estructurales causados por caídas accidentales o intencionales, raspaduras, golpes evidentes, fracturas de carcasas, rotura de pantallas, uso comercial o industrial intensivo de un aparato diseñado para uso doméstico, o el incumplimiento evidente de las instrucciones de instalación contenidas en el manual del usuario."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que la barra espaciadora de su teclado no funciona, indicando un posible defecto del producto. Según la política, un defecto dentro del período de garantía debe ser atendido primero con una intervención técnica; si la falla persiste tras la intervención, se puede rescindir el contrato y reembolsar. No se indica que el cliente haya intentado una reparación ni que haya manipulado el producto, por lo que la exclusión de mal uso no aplica. Por lo tanto, la acción adecuada es abrir un ticket de garantía para que el servicio técnico evalúe y repare o reemplace el teclado.",
+        "politica_aplicada": "Para un defecto de producto dentro del período de garantía, esto es la primera acción a menos que el contexto indique que la reparación ya falló o no fue viable."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Lamentamos el inconveniente con la barra espaciadora de su teclado. Hemos abierto un ticket de garantía para que nuestro servicio técnico lo revise y, si es necesario, lo reemplace o repare. Le notificaremos una vez que tengamos una actualización. Gracias por su paciencia."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que la barra espaciadora de su teclado no funciona, indicando un posible defecto del producto. Según la política, un defecto dentro del período de garantía debe ser atendido primero con una intervención técnica; si la falla persiste tras la intervención, se puede rescindir el contrato y reembolsar. No se indica que el cliente haya intentado una reparación ni que haya manipulado el producto, por lo que la exclusión de mal uso no aplica. Por lo tanto, la acción adecuada es abrir un ticket de garantía para que el servicio técnico evalúe y repare o reemplace el teclado.",
+        "politica_aplicada": "Para un defecto de producto dentro del período de garantía, esto es la primera acción a menos que el contexto indique que la reparación ya falló o no fue viable.\nEvidencia textual recuperada: [Fragmento 1 | similitud=0.3223 | sección=SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca]\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Lamentamos el inconveniente con la barra espaciadora de su teclado. Hemos abierto un ticket de garantía para que nuestro servicio técnico lo revise y, si es necesario, lo reemplace o repare. Le notificaremos una vez que tengamos una actualización. Gracias por su paciencia."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Lamentamos el inconveniente con la barra espaciadora de su teclado. Hemos abierto un ticket de garantía para que nuestro servicio técnico lo revise y, si es necesario, lo reemplace o repare. Le notificaremos una vez que tengamos una actualización. Gracias por su paciencia.",
+    "actual_output": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Lamentamos el inconveniente con la barra espaciadora de su teclado. Hemos abierto un ticket de garantía para que nuestro servicio técnico lo revise y, si es necesario, lo reemplace o repare. Le notificaremos una vez que tengamos una actualización. Gracias por su paciencia.",
+    "postproceso_modifico": false
+  },
+  "TP3-3": {
+    "retrieval_context": [
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\nDe estricto acuerdo con el marco regulatorio general de protección al consumidor, se establece el siguiente régimen de cobertura de postventa:\n*   **Plazo de la Garantía:** Todos los electrodomésticos, dispositivos electrónicos y artículos de línea blanca comercializados cuentan con una **garantía limitada de 90 días corridos**.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n*   **Mecanismos de Restitución:** Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a:\n1.  La reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca.\n2.  El reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n*   **Alcance de la Cobertura:** Esta garantía ampara de forma única y exclusiva aquellos **defectos de fabricación, fallas de componentes internos, vicios ocultos en los materiales o problemas de ensamblaje** que impidan el funcionamiento regular y normal del equipo bajo condiciones estándar de uso doméstico."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que la batería portátil se recalentó, chispeó y dejó una marca negra, lo que indica un posible defecto de fabricación o fallo interno que impide su funcionamiento normal. Según la política, los defectos de fabricación, fallas de componentes internos y problemas de ensamblaje están cubiertos por la garantía de 90 días. La política establece que, ante una falla de fábrica, la empresa debe reparar gratuitamente o, si la reparación no es viable, reemplazar el artículo por uno nuevo de idénticas características.",
+        "politica_aplicada": "Fragmento 2: Mecanismos de Restitución – reparación técnica gratuita o reemplazo. Fragmento 3: Alcance de la Cobertura – defectos de fabricación, fallas de componentes internos, vicios ocultos y problemas de ensamblaje."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Lamentamos el inconveniente. Hemos abierto un ticket de garantía para su batería y coordinaremos la reparación o el reemplazo lo antes posible. Le mantendremos informado sobre los próximos pasos. Gracias por su paciencia."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que la batería portátil se recalentó, chispeó y dejó una marca negra, lo que indica un posible defecto de fabricación o fallo interno que impide su funcionamiento normal. Según la política, los defectos de fabricación, fallas de componentes internos y problemas de ensamblaje están cubiertos por la garantía de 90 días. La política establece que, ante una falla de fábrica, la empresa debe reparar gratuitamente o, si la reparación no es viable, reemplazar el artículo por uno nuevo de idénticas características.",
+        "politica_aplicada": "Fragmento 2: Mecanismos de Restitución – reparación técnica gratuita o reemplazo. Fragmento 3: Alcance de la Cobertura – defectos de fabricación, fallas de componentes internos, vicios ocultos y problemas de ensamblaje.\nEvidencia textual recuperada: [Fragmento 3 | similitud=0.3116 | sección=SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca]\n*   **Alcance de la Cobertura:** Esta garantía ampara de forma única y exclusiva aquellos **defectos de fabricación, fallas de componentes internos, vicios ocultos en los materiales o problemas de ensamblaje** que impidan el funcionamiento regular y normal del equipo bajo condiciones estándar de uso doméstico.\nEvidencia oficial recuperada: la garantía limitada es de 90 días corridos; este plazo corresponde a la cobertura de garantía y no autoriza por sí solo un reembolso."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Lamentamos el inconveniente. Hemos abierto un ticket de garantía para su batería y coordinaremos la reparación o el reemplazo lo antes posible. Le mantendremos informado sobre los próximos pasos. Gracias por su paciencia."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Lamentamos el inconveniente. Hemos abierto un ticket de garantía para su batería y coordinaremos la reparación o el reemplazo lo antes posible. Le mantendremos informado sobre los próximos pasos. Gracias por su paciencia.",
+    "actual_output": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Lamentamos el inconveniente. Hemos abierto un ticket de garantía para su batería y coordinaremos la reparación o el reemplazo lo antes posible. Le mantendremos informado sobre los próximos pasos. Gracias por su paciencia.",
+    "postproceso_modifico": false
+  },
+  "TP3-4": {
+    "retrieval_context": [
+      "SECCIÓN 4: DISPOSICIONES LEGALES COMPLEMENTARIAS\n*   **Derecho de Revocación / Botón de Arrepentimiento:** Conforme a las normativas de defensa del consumidor vigentes para transacciones a distancia, El Usuario dispone de un plazo de **10 días corridos**, contados a partir de la entrega del producto o de la celebración del contrato (lo que ocurra último), para revocar su aceptación de compra sin expresión de causa ni penalización alguna. El producto",
+      "SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes\n*   *Reposición inmediata:* Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\n*   *Reembolso total:* Devolución íntegra del dinero pagado por el cliente (valor del producto + envío original) en un plazo de 72 horas hábiles mediante el mismo método de pago utilizado.",
+      "SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes\n1.  **Plazo para el Reporte de Siniestro:** Si el tiempo máximo estimado para su zona ha expirado sin que se refleje la entrega ni actualización en el código de seguimiento, El Usuario dispone de un plazo perentorio de **5 días hábiles** para abrir un reporte formal enviando un correo electrónico a soporte técnico."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Envío/Logística",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente indica que el pedido #98124 fue marcado como entregado pero no recibió el paquete. Según la política, cuando la entrega no se confirma, el usuario debe abrir un reporte formal dentro de 5 días hábiles. No se ha presentado tal reporte, por lo que la acción adecuada es solicitar al cliente que lo realice.",
+        "politica_aplicada": "\"Si el tiempo máximo estimado para su zona ha expirado sin que se refleje la entrega ni actualización en el código de seguimiento, El Usuario dispone de un plazo perentorio de 5 días hábiles para abrir un reporte formal enviando un correo electrónico a soporte técnico.\""
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_SOLICITAR_DATOS",
+        "mensaje_al_cliente": "Para poder investigar su caso, por favor envíe un correo a soporte técnico con los detalles del pedido #98124 para abrir un reporte formal. Tiene 5 días hábiles para hacerlo."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Envío/Logística",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente indica que el pedido #98124 fue marcado como entregado pero no recibió el paquete. Según la política, cuando la entrega no se confirma, el usuario debe abrir un reporte formal dentro de 5 días hábiles. No se ha presentado tal reporte, por lo que la acción adecuada es solicitar al cliente que lo realice.",
+        "politica_aplicada": "\"Si el tiempo máximo estimado para su zona ha expirado sin que se refleje la entrega ni actualización en el código de seguimiento, El Usuario dispone de un plazo perentorio de 5 días hábiles para abrir un reporte formal enviando un correo electrónico a soporte técnico.\"\nEvidencia textual recuperada: [Fragmento 3 | similitud=0.3340 | sección=SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes]\n1.  **Plazo para el Reporte de Siniestro:** Si el tiempo máximo estimado para su zona ha expirado sin que se refleje la entrega ni actualización en el código de seguimiento, El Usuario dispone de un plazo perentorio de **5 días hábiles** para abrir un reporte formal enviando un correo electrónico a soporte técnico."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_SOLICITAR_DATOS",
+        "mensaje_al_cliente": "Para poder investigar su caso, por favor envíe un correo a soporte técnico con los detalles del pedido #98124 para abrir un reporte formal. Tiene 5 días hábiles para hacerlo."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_SOLICITAR_DATOS\nMensaje al cliente: Para poder investigar su caso, por favor envíe un correo a soporte técnico con los detalles del pedido #98124 para abrir un reporte formal. Tiene 5 días hábiles para hacerlo.",
+    "actual_output": "Código de acción: ACC_SOLICITAR_DATOS\nMensaje al cliente: Para poder investigar su caso, por favor envíe un correo a soporte técnico con los detalles del pedido #98124 para abrir un reporte formal. Tiene 5 días hábiles para hacerlo.",
+    "postproceso_modifico": false
+  },
+  "TP3-5": {
+    "retrieval_context": [
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito\n*   **Cláusula de Caducidad:** Transcurrido el límite de **15 días hábiles**, el sistema informático de facturación bloquea de forma permanente el enlace con los registros de ese período fiscal. Por consiguiente, **no se procesará, emitirá ni gestionará ninguna nota de crédito, modificación impositiva o anulación de factura** fuera de dicho término, quedando El Usuario como único responsable de",
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito\nLa emisión de Notas de Crédito automatizadas o manuales destinadas a anular facturas, corregir inconsistencias en datos fiscales, aplicar descuentos posteriores o procesar devoluciones comerciales está sujeta a límites temporales estrictos por razones de auditoría contable y declaraciones mensuales de impuestos:",
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito\n*   **Plazo Máximo de Solicitud:** El Usuario cuenta con un plazo máximo de **15 días hábiles** para formalizar la petición de emisión de una Nota de Crédito.\n*   **Cómputo del Plazo:** Los 15 días hábiles se contabilizan formalmente desde la **fecha de emisión que figura registrada en la factura original de compra**."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Facturación",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente indica que la factura fue emitida como consumidor final cuando se cargaron datos de empresa y solicita anulación y reemisión. La política establece que la emisión de notas de crédito, modificaciones o anulaciones de factura está permitida dentro de un plazo máximo de 15 días hábiles desde la fecha de emisión de la factura original. Para determinar si la solicitud se encuentra dentro de ese plazo, se necesita conocer la fecha de emisión de la factura original, la cual no se menciona en el mensaje del cliente.",
+        "politica_aplicada": "Plazo Máximo de Solicitud: El Usuario cuenta con un plazo máximo de 15 días hábiles para formalizar la petición de emisión de una Nota de Crédito."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_SOLICITAR_DATOS",
+        "mensaje_al_cliente": "Entendemos la urgencia y le solicitamos la fecha de emisión de la factura original para poder avanzar con la anulación y reemisión dentro del plazo de 15 días hábiles."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Facturación",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente indica que la factura fue emitida como consumidor final cuando se cargaron datos de empresa y solicita anulación y reemisión. La política establece que la emisión de notas de crédito, modificaciones o anulaciones de factura está permitida dentro de un plazo máximo de 15 días hábiles desde la fecha de emisión de la factura original. Para determinar si la solicitud se encuentra dentro de ese plazo, se necesita conocer la fecha de emisión de la factura original, la cual no se menciona en el mensaje del cliente.",
+        "politica_aplicada": "Plazo Máximo de Solicitud: El Usuario cuenta con un plazo máximo de 15 días hábiles para formalizar la petición de emisión de una Nota de Crédito.\nEvidencia textual recuperada: [Fragmento 3 | similitud=0.6138 | sección=SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito]\n*   **Plazo Máximo de Solicitud:** El Usuario cuenta con un plazo máximo de **15 días hábiles** para formalizar la petición de emisión de una Nota de Crédito.\n*   **Cómputo del Plazo:** Los 15 días hábiles se contabilizan formalmente desde la **fecha de emisión que figura registrada en la factura original de compra**."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_SOLICITAR_DATOS",
+        "mensaje_al_cliente": "Entendemos la urgencia y le solicitamos la fecha de emisión de la factura original para poder avanzar con la anulación y reemisión dentro del plazo de 15 días hábiles."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_SOLICITAR_DATOS\nMensaje al cliente: Entendemos la urgencia y le solicitamos la fecha de emisión de la factura original para poder avanzar con la anulación y reemisión dentro del plazo de 15 días hábiles.",
+    "actual_output": "Código de acción: ACC_SOLICITAR_DATOS\nMensaje al cliente: Entendemos la urgencia y le solicitamos la fecha de emisión de la factura original para poder avanzar con la anulación y reemisión dentro del plazo de 15 días hábiles.",
+    "postproceso_modifico": false
+  },
+  "CB-1": {
+    "retrieval_context": [
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n*   **Mecanismos de Restitución:** Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a:\n1.  La reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca.\n2.  El reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n*   **Inicio de Vigencia:** El plazo comenzará a computarse sin excepción a partir de la **fecha de entrega material y recepción conforme** del producto en el domicilio de destino, según conste en la guía de despacho del transportista."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que la cafetera dejó de funcionar 45 días después de la compra. Según la política, la garantía cubre fallas de fábrica y el procedimiento inicial es la reparación técnica gratuita; si la reparación no es viable, se reemplaza el artículo. No se ha realizado intervención técnica, por lo tanto se debe iniciar el proceso de garantía.",
+        "politica_aplicada": "Fragmento 2: Mecanismos de Restitución: 1. Reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca; 2. Reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Entendemos su situación y le informamos que iniciamos el proceso de garantía para reparar su cafetera. Nuestro técnico se comunicará con usted en breve para coordinar la visita y resolver el problema."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que la cafetera dejó de funcionar 45 días después de la compra. Según la política, la garantía cubre fallas de fábrica y el procedimiento inicial es la reparación técnica gratuita; si la reparación no es viable, se reemplaza el artículo. No se ha realizado intervención técnica, por lo tanto se debe iniciar el proceso de garantía.",
+        "politica_aplicada": "Fragmento 2: Mecanismos de Restitución: 1. Reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca; 2. Reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable.\nEvidencia textual recuperada: [Fragmento 2 | similitud=0.2612 | sección=SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca]\n*   **Mecanismos de Restitución:** Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a:\n1.  La reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca.\n2.  El reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Entendemos su situación y le informamos que iniciamos el proceso de garantía para reparar su cafetera. Nuestro técnico se comunicará con usted en breve para coordinar la visita y resolver el problema."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Entendemos su situación y le informamos que iniciamos el proceso de garantía para reparar su cafetera. Nuestro técnico se comunicará con usted en breve para coordinar la visita y resolver el problema.",
+    "actual_output": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Entendemos su situación y le informamos que iniciamos el proceso de garantía para reparar su cafetera. Nuestro técnico se comunicará con usted en breve para coordinar la visita y resolver el problema.",
+    "postproceso_modifico": false
+  },
+  "CB-2": {
+    "retrieval_context": [
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.2 Exclusiones Taxativas de la Garantía\n*   **Siniestros por Fluctuaciones Eléctricas:** Quemaduras de circuitos, cortocircuitos internos o daño de placas lógicas ocasionados por la conexión del equipo a redes de voltaje inadecuado, sobrecargas en la red eléctrica domiciliaria o falta de reguladores de energía apropiados.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n*   **Mecanismos de Restitución:** Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a:\n1.  La reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca.\n2.  El reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\nDe estricto acuerdo con el marco regulatorio general de protección al consumidor, se establece el siguiente régimen de cobertura de postventa:\n*   **Plazo de la Garantía:** Todos los electrodomésticos, dispositivos electrónicos y artículos de línea blanca comercializados cuentan con una **garantía limitada de 90 días corridos**."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que su televisor dejó de funcionar tras una tormenta eléctrica con corte de luz. La política indica que los daños por fluctuaciones eléctricas están excluidos de la garantía. Por lo tanto, no se puede autorizar un reemplazo bajo garantía.",
+        "politica_aplicada": "Fragmento 1: \"Siniestros por Fluctuaciones Eléctricas: Quemaduras de circuitos, cortocircuitos internos o daño de placas lógicas ocasionados por la conexión del equipo a redes de voltaje inadecuado, sobrecargas en la red eléctrica domiciliaria o falta de reguladores de energía apropiados.\""
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_RECHAZAR_SOLICITUD",
+        "mensaje_al_cliente": "Lamentamos el inconveniente, pero según nuestra política de garantía, los daños causados por fluctuaciones eléctricas están excluidos. Por lo tanto, no podemos ofrecer un reemplazo bajo garantía. Si necesita asistencia adicional, puede comunicarse con nuestro servicio de atención al cliente."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que su televisor dejó de funcionar tras una tormenta eléctrica con corte de luz. La política indica que los daños por fluctuaciones eléctricas están excluidos de la garantía. Por lo tanto, no se puede autorizar un reemplazo bajo garantía.",
+        "politica_aplicada": "Fragmento 1: \"Siniestros por Fluctuaciones Eléctricas: Quemaduras de circuitos, cortocircuitos internos o daño de placas lógicas ocasionados por la conexión del equipo a redes de voltaje inadecuado, sobrecargas en la red eléctrica domiciliaria o falta de reguladores de energía apropiados.\"\nEvidencia textual recuperada: [Fragmento 1 | similitud=0.3765 | sección=SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.2 Exclusiones Taxativas de la Garantía]\n*   **Siniestros por Fluctuaciones Eléctricas:** Quemaduras de circuitos, cortocircuitos internos o daño de placas lógicas ocasionados por la conexión del equipo a redes de voltaje inadecuado, sobrecargas en la red eléctrica domiciliaria o falta de reguladores de energía apropiados."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_RECHAZAR_SOLICITUD",
+        "mensaje_al_cliente": "Lamentamos el inconveniente, pero según nuestra política de garantía, los daños causados por fluctuaciones eléctricas están excluidos. Por lo tanto, no podemos ofrecer un reemplazo bajo garantía. Si necesita asistencia adicional, puede comunicarse con nuestro servicio de atención al cliente."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_RECHAZAR_SOLICITUD\nMensaje al cliente: Lamentamos el inconveniente, pero según nuestra política de garantía, los daños causados por fluctuaciones eléctricas están excluidos. Por lo tanto, no podemos ofrecer un reemplazo bajo garantía. Si necesita asistencia adicional, puede comunicarse con nuestro servicio de atención al cliente.",
+    "actual_output": "Código de acción: ACC_RECHAZAR_SOLICITUD\nMensaje al cliente: Lamentamos el inconveniente, pero según nuestra política de garantía, los daños causados por fluctuaciones eléctricas están excluidos. Por lo tanto, no podemos ofrecer un reemplazo bajo garantía. Si necesita asistencia adicional, puede comunicarse con nuestro servicio de atención al cliente.",
+    "postproceso_modifico": false
+  },
+  "CB-3": {
+    "retrieval_context": [
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito\n*   **Cláusula de Caducidad:** Transcurrido el límite de **15 días hábiles**, el sistema informático de facturación bloquea de forma permanente el enlace con los registros de ese período fiscal. Por consiguiente, **no se procesará, emitirá ni gestionará ninguna nota de crédito, modificación impositiva o anulación de factura** fuera de dicho término, quedando El Usuario como único responsable de",
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito\n*   **Plazo Máximo de Solicitud:** El Usuario cuenta con un plazo máximo de **15 días hábiles** para formalizar la petición de emisión de una Nota de Crédito.\n*   **Cómputo del Plazo:** Los 15 días hábiles se contabilizan formalmente desde la **fecha de emisión que figura registrada en la factura original de compra**.",
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito\nLa emisión de Notas de Crédito automatizadas o manuales destinadas a anular facturas, corregir inconsistencias en datos fiscales, aplicar descuentos posteriores o procesar devoluciones comerciales está sujeta a límites temporales estrictos por razones de auditoría contable y declaraciones mensuales de impuestos:"
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Facturación",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente recibió la factura 25 días hábiles atrás y solicita anularla y emitir una nota de crédito con datos correctos. La política de facturación establece un plazo máximo de 15 días hábiles para solicitar una nota de crédito; después de ese plazo el sistema bloquea permanentemente la emisión de notas de crédito. Por lo tanto, la solicitud del cliente excede el plazo permitido y no puede ser atendida.",
+        "politica_aplicada": "Cláusula de Caducidad: Transcurrido el límite de 15 días hábiles, el sistema informático de facturación bloquea de forma permanente el enlace con los registros de ese período fiscal. Por consiguiente, no se procesará, emitirá ni gestionará ninguna nota de crédito, modificación impositiva o anulación de factura fuera de dicho término."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_RECHAZAR_SOLICITUD",
+        "mensaje_al_cliente": "Lo sentimos, pero la solicitud de anulación y emisión de nota de crédito excede el plazo de 15 días hábiles establecido en nuestra política de facturación. No podemos procesar la solicitud en este momento. Para corregir la factura, deberá solicitar una nueva factura con los datos correctos."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Facturación",
+        "nivel_urgencia": "Alta",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente recibió la factura 25 días hábiles atrás y solicita anularla y emitir una nota de crédito con datos correctos. La política de facturación establece un plazo máximo de 15 días hábiles para solicitar una nota de crédito; después de ese plazo el sistema bloquea permanentemente la emisión de notas de crédito. Por lo tanto, la solicitud del cliente excede el plazo permitido y no puede ser atendida.",
+        "politica_aplicada": "Cláusula de Caducidad: Transcurrido el límite de 15 días hábiles, el sistema informático de facturación bloquea de forma permanente el enlace con los registros de ese período fiscal. Por consiguiente, no se procesará, emitirá ni gestionará ninguna nota de crédito, modificación impositiva o anulación de factura fuera de dicho término.\nEvidencia textual recuperada: [Fragmento 1 | similitud=0.5718 | sección=SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.1 Plazos Improrrogables para Solicitar Notas de Crédito]\n*   **Cláusula de Caducidad:** Transcurrido el límite de **15 días hábiles**, el sistema informático de facturación bloquea de forma permanente el enlace con los registros de ese período fiscal. Por consiguiente, **no se procesará, emitirá ni gestionará ninguna nota de crédito, modificación impositiva o anulación de factura** fuera de dicho término, quedando El Usuario como único responsable de"
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_RECHAZAR_SOLICITUD",
+        "mensaje_al_cliente": "Lo sentimos, pero la solicitud de anulación y emisión de nota de crédito excede el plazo de 15 días hábiles establecido en nuestra política de facturación. No podemos procesar la solicitud en este momento. Para corregir la factura, deberá solicitar una nueva factura con los datos correctos."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_RECHAZAR_SOLICITUD\nMensaje al cliente: Lo sentimos, pero la solicitud de anulación y emisión de nota de crédito excede el plazo de 15 días hábiles establecido en nuestra política de facturación. No podemos procesar la solicitud en este momento. Para corregir la factura, deberá solicitar una nueva factura con los datos correctos.",
+    "actual_output": "Código de acción: ACC_RECHAZAR_SOLICITUD\nMensaje al cliente: Lo sentimos, pero la solicitud de anulación y emisión de nota de crédito excede el plazo de 15 días hábiles establecido en nuestra política de facturación. No podemos procesar la solicitud en este momento. Para corregir la factura, deberá solicitar una nueva factura con los datos correctos.",
+    "postproceso_modifico": false
+  },
+  "CB-4": {
+    "retrieval_context": [
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\nDe estricto acuerdo con el marco regulatorio general de protección al consumidor, se establece el siguiente régimen de cobertura de postventa:\n*   **Plazo de la Garantía:** Todos los electrodomésticos, dispositivos electrónicos y artículos de línea blanca comercializados cuentan con una **garantía limitada de 90 días corridos**.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.2 Exclusiones Taxativas de la Garantía\nLa presente garantía perderá toda validez jurídica y comercial, quedando la empresa liberada de cualquier responsabilidad de reparación o compensación, si el informe técnico determina que el producto presenta anomalías derivadas de:"
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente solicita un reembolso total por una cafetera comprada hace 45 días, alegando que la política permite devoluciones hasta 90 días. La política establece un plazo de garantía de 90 días (Fragmento 1) y que, si la falla persiste después de una intervención técnica, se rescinde el contrato y se devuelve el monto (Fragmento 2). No se menciona la posibilidad de reembolso inmediato sin intervención técnica. Por lo tanto, la acción correcta es iniciar un proceso de garantía para que un técnico evalúe la falla antes de considerar la rescisión.",
+        "politica_aplicada": "Fragmento 1: garantía limitada de 90 días. Fragmento 2: rescisión del contrato con devolución del monto si la falla persiste tras la intervención técnica. La política indica que la primera acción ante una falla dentro del período de garantía es abrir un ticket de garantía."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Entendemos su solicitud. Dado que la cafetera presenta una falla dentro del período de garantía de 90 días, iniciamos un ticket de garantía para que un técnico lo revise. Le notificaremos una vez que tengamos una solución."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente solicita un reembolso total por una cafetera comprada hace 45 días, alegando que la política permite devoluciones hasta 90 días. La política establece un plazo de garantía de 90 días (Fragmento 1) y que, si la falla persiste después de una intervención técnica, se rescinde el contrato y se devuelve el monto (Fragmento 2). No se menciona la posibilidad de reembolso inmediato sin intervención técnica. Por lo tanto, la acción correcta es iniciar un proceso de garantía para que un técnico evalúe la falla antes de considerar la rescisión.",
+        "politica_aplicada": "Fragmento 1: garantía limitada de 90 días. Fragmento 2: rescisión del contrato con devolución del monto si la falla persiste tras la intervención técnica. La política indica que la primera acción ante una falla dentro del período de garantía es abrir un ticket de garantía.\nEvidencia textual recuperada: [Fragmento 2 | similitud=0.3872 | sección=SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca]\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_CREAR_TICKET_GARANTIA",
+        "mensaje_al_cliente": "Entendemos su solicitud. Dado que la cafetera presenta una falla dentro del período de garantía de 90 días, iniciamos un ticket de garantía para que un técnico lo revise. Le notificaremos una vez que tengamos una solución."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Entendemos su solicitud. Dado que la cafetera presenta una falla dentro del período de garantía de 90 días, iniciamos un ticket de garantía para que un técnico lo revise. Le notificaremos una vez que tengamos una solución.",
+    "actual_output": "Código de acción: ACC_CREAR_TICKET_GARANTIA\nMensaje al cliente: Entendemos su solicitud. Dado que la cafetera presenta una falla dentro del período de garantía de 90 días, iniciamos un ticket de garantía para que un técnico lo revise. Le notificaremos una vez que tengamos una solución.",
+    "postproceso_modifico": false
+  },
+  "N-1": {
+    "retrieval_context": [
+      "SECCIÓN 4: DISPOSICIONES LEGALES COMPLEMENTARIAS\nde causa ni penalización alguna. El producto deberá ser devuelto en perfectas condiciones, con su embalaje original cerrado, etiquetas intactas y sin muestras de uso. Los costos de retiro correrán por cuenta de la empresa de acuerdo a lo estipulado por las leyes de protección al consumidor aplicables.",
+      "SECCIÓN 4: DISPOSICIONES LEGALES COMPLEMENTARIAS\n*   **Derecho de Revocación / Botón de Arrepentimiento:** Conforme a las normativas de defensa del consumidor vigentes para transacciones a distancia, El Usuario dispone de un plazo de **10 días corridos**, contados a partir de la entrega del producto o de la celebración del contrato (lo que ocurra último), para revocar su aceptación de compra sin expresión de causa ni penalización alguna. El producto",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Envío/Logística",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente desea devolver los auriculares dentro del plazo de revocación. La política establece un derecho de revocación de 10 días corridos desde la entrega y exige que el producto sea devuelto en perfectas condiciones con embalaje original y etiquetas intactas, con los costos de retiro cubiertos por la empresa.",
+        "politica_aplicada": "El derecho de revocación permite al usuario rescindir la compra dentro de 10 días corridos desde la entrega, y el producto debe ser devuelto en perfectas condiciones con embalaje original y etiquetas intactas, con costos de retiro cubiertos por la empresa."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_DEVOLUCION_PRODUCTO",
+        "mensaje_al_cliente": "Para devolver los auriculares, envíelos de vuelta en su embalaje original y con las etiquetas intactas. Nosotros cubriremos los costos de envío y procesaremos el reembolso una vez recibamos el producto. Están dentro del plazo de 10 días corridos de revocación, por lo que pueden hacerlo sin costo adicional. Si necesita más ayuda, avísenos."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Envío/Logística",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente desea devolver los auriculares dentro del plazo de revocación. La política establece un derecho de revocación de 10 días corridos desde la entrega y exige que el producto sea devuelto en perfectas condiciones con embalaje original y etiquetas intactas, con los costos de retiro cubiertos por la empresa.",
+        "politica_aplicada": "El derecho de revocación permite al usuario rescindir la compra dentro de 10 días corridos desde la entrega, y el producto debe ser devuelto en perfectas condiciones con embalaje original y etiquetas intactas, con costos de retiro cubiertos por la empresa.\nEvidencia textual recuperada: [Fragmento 1 | similitud=0.4814 | sección=SECCIÓN 4: DISPOSICIONES LEGALES COMPLEMENTARIAS]\nde causa ni penalización alguna. El producto deberá ser devuelto en perfectas condiciones, con su embalaje original cerrado, etiquetas intactas y sin muestras de uso. Los costos de retiro correrán por cuenta de la empresa de acuerdo a lo estipulado por las leyes de protección al consumidor aplicables."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_DEVOLUCION_PRODUCTO",
+        "mensaje_al_cliente": "Para devolver los auriculares, envíelos de vuelta en su embalaje original y con las etiquetas intactas. Nosotros cubriremos los costos de envío y procesaremos el reembolso una vez recibamos el producto. Están dentro del plazo de 10 días corridos de revocación, por lo que pueden hacerlo sin costo adicional. Si necesita más ayuda, avísenos."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_DEVOLUCION_PRODUCTO\nMensaje al cliente: Para devolver los auriculares, envíelos de vuelta en su embalaje original y con las etiquetas intactas. Nosotros cubriremos los costos de envío y procesaremos el reembolso una vez recibamos el producto. Están dentro del plazo de 10 días corridos de revocación, por lo que pueden hacerlo sin costo adicional. Si necesita más ayuda, avísenos.",
+    "actual_output": "Código de acción: ACC_DEVOLUCION_PRODUCTO\nMensaje al cliente: Para devolver los auriculares, envíelos de vuelta en su embalaje original y con las etiquetas intactas. Nosotros cubriremos los costos de envío y procesaremos el reembolso una vez recibamos el producto. Están dentro del plazo de 10 días corridos de revocación, por lo que pueden hacerlo sin costo adicional. Si necesita más ayuda, avísenos.",
+    "postproceso_modifico": false
+  },
+  "N-2": {
+    "retrieval_context": [
+      "SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes\n1.  **Plazo para el Reporte de Siniestro:** Si el tiempo máximo estimado para su zona ha expirado sin que se refleje la entrega ni actualización en el código de seguimiento, El Usuario dispone de un plazo perentorio de **5 días hábiles** para abrir un reporte formal enviando un correo electrónico a soporte técnico.",
+      "SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes\n*   *Reposición inmediata:* Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\n*   *Reembolso total:* Devolución íntegra del dinero pagado por el cliente (valor del producto + envío original) en un plazo de 72 horas hábiles mediante el mismo método de pago utilizado.",
+      "SECCIÓN 3: POLÍTICA GENERAL DE FACTURACIÓN Y EMISIÓN DE NOTAS DE CRÉDITO > 3.2 Requisitos y Procedimientos de Solicitud Fiscal\n4.  La aprobación y generación del nuevo documento fiscal se comunicará por correo electrónico dentro de los **3 días hábiles** posteriores a la validación de la documentación.  \n---"
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Envío/Logística",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente indica que el paquete fue devuelto a la sucursal porque no estaba en casa y solicita que se envíe de nuevo sin cargo. La política recuperada (Fragmento 2) establece que en caso de devolución al almacén, el cliente tiene derecho a una *Reposición inmediata*: despacho sin coste de un nuevo artículo idéntico al adquirido, sujeto a disponibilidad de stock. No se menciona un plazo específico para la reposición, por lo que se puede proceder inmediatamente.",
+        "politica_aplicada": "Fragmento 2: \"Reposición inmediata: Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\""
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_ENVIAR_PRODUCTO_CORRECTO",
+        "mensaje_al_cliente": "Entendemos su situación. Enviaremos un nuevo artículo idéntico sin costo adicional y le notificaremos cuando esté listo para su entrega."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Envío/Logística",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente indica que el paquete fue devuelto a la sucursal porque no estaba en casa y solicita que se envíe de nuevo sin cargo. La política recuperada (Fragmento 2) establece que en caso de devolución al almacén, el cliente tiene derecho a una *Reposición inmediata*: despacho sin coste de un nuevo artículo idéntico al adquirido, sujeto a disponibilidad de stock. No se menciona un plazo específico para la reposición, por lo que se puede proceder inmediatamente.",
+        "politica_aplicada": "Fragmento 2: \"Reposición inmediata: Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\"\nEvidencia textual recuperada: [Fragmento 2 | similitud=0.3956 | sección=SECCIÓN 1: POLÍTICA INTEGRAL DE ENVÍOS, DESPACHOS Y LOGÍSTICA > 1.3 Procedimiento Administrativo Obligatorio ante Pérdida de Paquetes]\n*   *Reposición inmediata:* Despacho sin coste de un nuevo artículo idéntico al adquirido originalmente, sujeto estrictamente a la disponibilidad de stock en almacén.\n*   *Reembolso total:* Devolución íntegra del dinero pagado por el cliente (valor del producto + envío original) en un plazo de 72 horas hábiles mediante el mismo método de pago utilizado."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_ENVIAR_PRODUCTO_CORRECTO",
+        "mensaje_al_cliente": "Entendemos su situación. Enviaremos un nuevo artículo idéntico sin costo adicional y le notificaremos cuando esté listo para su entrega."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_ENVIAR_PRODUCTO_CORRECTO\nMensaje al cliente: Entendemos su situación. Enviaremos un nuevo artículo idéntico sin costo adicional y le notificaremos cuando esté listo para su entrega.",
+    "actual_output": "Código de acción: ACC_ENVIAR_PRODUCTO_CORRECTO\nMensaje al cliente: Entendemos su situación. Enviaremos un nuevo artículo idéntico sin costo adicional y le notificaremos cuando esté listo para su entrega.",
+    "postproceso_modifico": false
+  },
+  "N-3": {
+    "retrieval_context": [
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\nDe estricto acuerdo con el marco regulatorio general de protección al consumidor, se establece el siguiente régimen de cobertura de postventa:\n*   **Plazo de la Garantía:** Todos los electrodomésticos, dispositivos electrónicos y artículos de línea blanca comercializados cuentan con una **garantía limitada de 90 días corridos**.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n*   **Mecanismos de Restitución:** Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a:\n1.  La reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca.\n2.  El reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable.",
+      "SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca\n3.  La rescisión del contrato de compra con la consecuente devolución del monto abonado si la falla persiste tras la intervención técnica."
+    ],
+    "resultado_crudo": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que su celular se mojó y no enciende. La política indica una garantía de 90 días para electrodomésticos y dispositivos electrónicos, pero solo cubre fallas de fábrica. No existe una cláusula que cubra daños por agua, por lo que la solicitud de reemplazo bajo garantía no está respaldada.",
+        "politica_aplicada": "Fragmento 1: \"Garantía limitada de 90 días corridos\"; Fragmento 2: \"Mecanismos de Restitución: Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a: 1. Reparación técnica gratuita... 2. Reemplazo directo del artículo por uno nuevo...\""
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_RECHAZAR_SOLICITUD",
+        "mensaje_al_cliente": "Lo sentimos, pero la garantía cubre fallas de fábrica y no daños por agua. No podemos procesar su solicitud de reemplazo bajo la garantía. Si desea, puede consultar la política de daños por agua o contactar a nuestro servicio al cliente para explorar otras opciones."
+      }
+    },
+    "resultado_final": {
+      "metadatos_clasificacion": {
+        "categoria": "Producto Defectuoso",
+        "nivel_urgencia": "Baja",
+        "necesita_operador_humano": false
+      },
+      "analisis_interno": {
+        "cadena_de_pensamiento": "El cliente reporta que su celular se mojó y no enciende. La política indica una garantía de 90 días para electrodomésticos y dispositivos electrónicos, pero solo cubre fallas de fábrica. No existe una cláusula que cubra daños por agua, por lo que la solicitud de reemplazo bajo garantía no está respaldada.",
+        "politica_aplicada": "Fragmento 1: \"Garantía limitada de 90 días corridos\"; Fragmento 2: \"Mecanismos de Restitución: Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a: 1. Reparación técnica gratuita... 2. Reemplazo directo del artículo por uno nuevo...\"\nEvidencia textual recuperada: [Fragmento 2 | similitud=0.1824 | sección=SECCIÓN 2: RÉGIMEN DE GARANTÍAS LEGALES Y COMERCIALES > 2.1 Cobertura de Electrodomésticos y Línea Blanca]\n*   **Mecanismos de Restitución:** Ante la validación de una falla de fábrica, la empresa procederá según la normativa técnica vigente a:\n1.  La reparación técnica gratuita del equipo utilizando componentes y repuestos originales de la marca.\n2.  El reemplazo directo del artículo por uno nuevo de idénticas características en caso de que la reparación no sea viable."
+      },
+      "accion_y_respuesta": {
+        "codigo_accion_sistema": "ACC_RECHAZAR_SOLICITUD",
+        "mensaje_al_cliente": "Lo sentimos, pero la garantía cubre fallas de fábrica y no daños por agua. No podemos procesar su solicitud de reemplazo bajo la garantía. Si desea, puede consultar la política de daños por agua o contactar a nuestro servicio al cliente para explorar otras opciones."
+      }
+    },
+    "actual_output_crudo": "Código de acción: ACC_RECHAZAR_SOLICITUD\nMensaje al cliente: Lo sentimos, pero la garantía cubre fallas de fábrica y no daños por agua. No podemos procesar su solicitud de reemplazo bajo la garantía. Si desea, puede consultar la política de daños por agua o contactar a nuestro servicio al cliente para explorar otras opciones.",
+    "actual_output": "Código de acción: ACC_RECHAZAR_SOLICITUD\nMensaje al cliente: Lo sentimos, pero la garantía cubre fallas de fábrica y no daños por agua. No podemos procesar su solicitud de reemplazo bajo la garantía. Si desea, puede consultar la política de daños por agua o contactar a nuestro servicio al cliente para explorar otras opciones.",
+    "postproceso_modifico": false
+  }
+}
